@@ -1,0 +1,2 @@
+# text.js
+for sample
